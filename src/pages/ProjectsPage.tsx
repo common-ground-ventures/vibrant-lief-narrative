@@ -31,7 +31,7 @@ const projects = [
     type: "Boutique 55+ Community",
     desc: "A boutique 55+ community where people trade square footage for more time and freedom.",
     location: "Arizona",
-    status: "In Design",
+    status: "In Concept",
     featured: false,
     zoom: 1.10,
   },
@@ -41,7 +41,7 @@ const projects = [
     type: "Office-to-Residential",
     desc: "14-story conversion from commercial office to modern residential. SABS cementitious coating system throughout.",
     location: "Phoenix, AZ",
-    status: "In Development",
+    status: "In Planning",
     featured: false,
   },
   {
@@ -50,7 +50,7 @@ const projects = [
     type: "Equestrian Community",
     desc: "100+ acre equestrian community with luxury custom homes built with EPS foam panels and SABS Technology.",
     location: "Scottsdale, AZ",
-    status: "In Development",
+    status: "In Planning",
     featured: false,
   },
   {
@@ -59,7 +59,7 @@ const projects = [
     type: "Multi-Family",
     desc: "204-unit multi-family development. $56M savings vs. traditional construction methods.",
     location: "Pahrump, NV",
-    status: "In Development",
+    status: "In Concept",
     featured: false,
   },
 ];
